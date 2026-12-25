@@ -4,7 +4,7 @@
 
 Écris un mot, un pays en sort : montagnes, glaciers, lacs, villages, routes, sentiers et environ trois cents noms de lieux, dessinés comme une feuille de la carte nationale suisse. Le même mot donne toujours le même pays. Aucun n'existe.
 
-[![Feuille 1393, Prasengo, née de la graine 42](docs/sheet.jpg)](https://imtoocompedidiv.github.io/nulle-part/#42)
+[![La feuille Prasengo, née de la graine 42](docs/sheet.jpg)](https://imtoocompedidiv.github.io/nulle-part/#42)
 
 Un clic sur la feuille plante un poteau indicateur. Ses flèches montrent par où partent les chemins, et les temps de marche suivent la formule des vrais panneaux suisses.
 

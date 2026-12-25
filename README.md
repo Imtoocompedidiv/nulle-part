@@ -4,7 +4,7 @@
 
 Type a word and a country grows from it: mountains, glaciers, lakes, villages, roads, footpaths and some three hundred place names, drawn as a sheet of the Swiss national map would be. The same word always gives the same country. None of them exists.
 
-[![Sheet 1393, Prasengo, grown from the seed 42](docs/sheet.jpg)](https://imtoocompedidiv.github.io/nulle-part/#42)
+[![The Prasengo sheet, grown from the seed 42](docs/sheet.jpg)](https://imtoocompedidiv.github.io/nulle-part/#42)
 
 Click anywhere on a sheet to plant a hiking signpost. Its arms point where the paths leave, and the times on them follow the formula used on real Swiss signs.
 
