@@ -49,7 +49,7 @@ La concavité dit à quelle vitesse une rivière s'aplanit en se chargeant d'eau
 
 ## Limites
 
-- Un pays demande quelques secondes sur un portable récent, davantage sur un téléphone.
+- Un pays demande quatre à six secondes sur une machine de GitHub, dans Chrome comme dans Firefox et WebKit. Il en faut davantage sur un téléphone.
 - La feuille a des bords. Les rivières en sortent par deux à quatre brèches, et aucune feuille voisine ne les prolonge.
 - La glace sculpte sans dynamique. Les glaciers viennent d'un bilan de masse et d'une épaisseur de glace plastique.
 - Les noms romanches empruntent les sons de l'Engadine et ne convaincraient pas tous un locuteur.

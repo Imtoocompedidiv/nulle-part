@@ -199,7 +199,7 @@ $("save").onclick = async () => {
   setTimeout(() => URL.revokeObjectURL(url), 10000);
   b.disabled = false; b.textContent = t.save;
 };
-const printStrip = (width: number, height: number, note: string): Promise<Blob> => new Promise((done) => { exported = done; ask({ kind: "strip", width, height, note }); });
+const printStrip = (width: number, height: number, note: string, type = "image/png"): Promise<Blob> => new Promise((done) => { exported = done; ask({ kind: "strip", width, height, note, type }); });
 /** For scripts: the daily strip and the end-to-end test. */
 Object.assign(window, { nullePart: { printSheet, printStrip, table, world: () => world, sign: () => sign, fingerprint: () => world && fingerprint(world) } });
 

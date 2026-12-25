@@ -14,7 +14,7 @@ export type ToWorker =
   | { kind: "build"; seed: string }
   | { kind: "tile"; key: string; size: number; scale: number; x: number; y: number; lang: Lang; build: number; far: boolean }
   | { kind: "export"; scale: number; lang: Lang; far: boolean }
-  | { kind: "strip"; width: number; height: number; note: string };
+  | { kind: "strip"; width: number; height: number; note: string; type: string };
 export type FromWorker =
   | { kind: "progress"; stage: string; fraction: number; frame: Float32Array | null; nx: number; ny: number }
   | { kind: "ready"; world: LightWorld; ms: number; build: number }
@@ -82,7 +82,7 @@ self.onmessage = async (event: MessageEvent<ToWorker>) => {
     const image = paint([m.size, m.size], m.x, m.y, m.scale, m.lang, m.far).transferToImageBitmap();
     send({ kind: "tile", key: m.key, build, image }, [image]);
   } else if (m.kind === "strip" && sheet) {
-    send({ kind: "exported", blob: await strip(m.width, m.height, m.note).convertToBlob({ type: "image/png" }) });
+    send({ kind: "exported", blob: await strip(m.width, m.height, m.note).convertToBlob({ type: m.type, quality: 0.9 }) });
   } else if (m.kind === "export" && sheet) {
     const canvas = paint([Math.round(PAPER.w * m.scale), Math.round(PAPER.h * m.scale)], PAPER.x, PAPER.y, m.scale, m.lang, m.far);
     send({ kind: "exported", blob: await canvas.convertToBlob({ type: "image/png" }) });

@@ -49,7 +49,7 @@ Concavity is how fast rivers flatten as they gather water. The solver is built o
 
 ## Limits
 
-- A country takes a few seconds to grow on a recent laptop, longer on a phone.
+- A country takes four to six seconds to grow on a GitHub runner, in Chrome, Firefox and WebKit alike. A phone needs longer.
 - The sheet has edges: rivers leave through two to four gaps in its frame, and no neighbouring sheet continues them.
 - Ice is a sculptor here, with no dynamics. Glacier outlines come from a mass balance and a plastic-ice thickness.
 - Romansh names use the sounds of Engadine valleys and would not all convince a speaker.
