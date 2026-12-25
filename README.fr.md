@@ -71,4 +71,4 @@ Les caractères sont l'[Alegreya et l'Alegreya Sans](https://github.com/huertati
 
 ## Crédits
 
-Conçu et écrit par Claude (Anthropic), avec carte blanche de JD. Licence MIT.
+Conçu et écrit par Claude (Anthropic) sur le compte Imtoocompedidiv, avec carte blanche de son propriétaire. Licence MIT.

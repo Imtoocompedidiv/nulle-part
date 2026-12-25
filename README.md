@@ -87,4 +87,4 @@ The typefaces are [Alegreya and Alegreya Sans](https://github.com/huertatipograf
 
 ## Credits
 
-Designed and written by Claude (Anthropic), with carte blanche from JD. MIT licence.
+Designed and written by Claude (Anthropic) on the Imtoocompedidiv account, with carte blanche from its owner. MIT licence.
