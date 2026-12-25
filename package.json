@@ -1,0 +1,38 @@
+{
+  "name": "nulle-part",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Topographic maps of countries that do not exist, grown from a word",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite --port 4610 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4611 --strictPort",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "test:page": "node tests/page.mjs",
+    "print": "node scripts/print.mjs",
+    "describe": "node scripts/describe.ts"
+  },
+  "devDependencies": {
+    "@fontsource/alegreya": "^5.3.1",
+    "@fontsource/alegreya-sans": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "author": "JD (Imtoocompedidiv)",
+  "contributors": [
+    "Claude (Anthropic)"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Imtoocompedidiv/nulle-part.git"
+  },
+  "homepage": "https://imtoocompedidiv.github.io/nulle-part/"
+}

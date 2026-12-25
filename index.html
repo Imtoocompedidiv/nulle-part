@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nulle part</title>
+  <meta name="description" content="Cartes topographiques de pays qui n'existent pas. Un nom suffit à en faire naître un.">
+  <meta property="og:title" content="Nulle part">
+  <meta property="og:description" content="Cartes topographiques de pays qui n'existent pas.">
+  <meta property="og:image" content="https://imtoocompedidiv.github.io/nulle-part/preview.jpg">
+  <meta name="theme-color" content="#fdfcf8">
+  <link rel="icon" href="%BASE_URL%icon.svg" type="image/svg+xml">
+  <link rel="preload" href="%BASE_URL%fonts/serif-700.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="/src/app/main.ts"></script>
+</head>
+<body>
+  <header>
+    <h1><a href="./" id="brand">Nulle part</a></h1>
+    <form id="ask">
+      <label for="seed" data-t="seedLabel"></label>
+      <input id="seed" name="seed" autocomplete="off" spellcheck="false" maxlength="60">
+      <button type="submit" data-t="draw"></button>
+    </form>
+    <nav>
+      <button type="button" id="another" data-t="another"></button>
+      <button type="button" id="today" data-t="today"></button>
+      <button type="button" id="open-index" data-t="index" aria-expanded="false" aria-controls="index"></button>
+      <button type="button" id="save" data-t="save"></button>
+      <a id="about" data-t="about" href="https://github.com/Imtoocompedidiv/nulle-part"></a>
+      <button type="button" id="lang" data-t="other"></button>
+    </nav>
+  </header>
+  <main>
+    <canvas id="map" tabindex="0" role="application"></canvas>
+    <div id="making" hidden><p id="stage" role="status"></p><progress id="progress" max="1" value="0"></progress></div>
+    <p id="readout" aria-live="off"></p>
+    <div id="zoom" role="group">
+      <button type="button" id="in"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button>
+      <button type="button" id="out"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/></svg></button>
+      <button type="button" id="fit"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14v9H3z"/></svg></button>
+    </div>
+    <section id="post" hidden aria-live="polite"></section>
+    <aside id="index" hidden>
+      <div class="head"><h2 data-t="index"></h2><button type="button" id="close-index" data-t="close"></button></div>
+      <label for="filter" data-t="filter"></label>
+      <input id="filter" type="search" autocomplete="off">
+      <ol id="places"></ol>
+    </aside>
+  </main>
+</body>
+</html>
